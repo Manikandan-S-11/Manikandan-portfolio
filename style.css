@@ -1,0 +1,175 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f5f7;
+    color: #111;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 85%;
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 40px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn {
+    background: #111;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    border: none;
+    cursor: pointer;
+}
+
+h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+h2 {
+    border-bottom: 2px solid #000;
+    padding-bottom: 6px;
+    margin-top: 28px;
+}
+
+ul {
+    margin: 8px 0 0 18px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #111;
+    border-radius: 6px;
+    font-size: 14px;
+    background: #fafafa;
+}
+
+input:focus, textarea:focus {
+    border-color: #000;
+    outline: none;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .btn {
+        margin-top: 8px;
+    }
+}
+
+/* Custom Modern Styles for Manikandan S */
+
+:root {
+    --primary-blue: #60a5fa;
+    --dark-bg: #0f172a;
+    --card-bg: #1e293b;
+    --text-slate: #94a3b8;
+}
+
+/* 1. Animated Gradient Background */
+body {
+    background: linear-gradient(-45deg, #0f172a, #1e1b4b, #0f172a, #020617);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* 2. Smooth Navigation Blur */
+nav {
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    background: rgba(15, 23, 42, 0.8);
+}
+
+/* 3. Hero Section Glow */
+header h1 {
+    background: linear-gradient(to right, #fff, var(--primary-blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 10px rgba(96, 165, 250, 0.3));
+}
+
+/* 4. Card Styling */
+.bg-slate-800, .bg-slate-900 {
+    background: rgba(30, 41, 59, 0.7) !important;
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.bg-slate-800:hover, .skill-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary-blue) !important;
+    box-shadow: 0 10px 30px -10px rgba(96, 165, 250, 0.3);
+}
+
+/* 5. Styled Form Inputs */
+input, textarea {
+    background: rgba(15, 23, 42, 0.6) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    transition: all 0.3s ease !important;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--primary-blue) !important;
+    box-shadow: 0 0 15px rgba(96, 165, 250, 0.2);
+    transform: scale(1.01);
+}
+
+/* 6. Button Animation */
+button[type="submit"] {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+button[type="submit"]:after {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: 0.5s;
+}
+
+button[type="submit"]:hover:after {
+    left: 100%;
+}
+
+/* 7. Section Transitions */
+section {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

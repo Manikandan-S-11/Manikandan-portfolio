@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MANIKANDAN S | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; }
+        .skill-card:hover { transform: translateY(-5px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body>
+
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl font-bold text-blue-400 tracking-wider">MANIKANDAN S</h1>
+            <div class="space-x-8 hidden md:flex">
+                <a href="#about" class="hover:text-blue-400 transition">About</a>
+                <a href="#skills" class="hover:text-blue-400 transition">Skills</a>
+                <a href="#project" class="hover:text-blue-400 transition">Project</a>
+                <a href="#contact" class="hover:text-blue-400 transition text-blue-400 font-semibold">Contact</a>
+            </div>
+        </div>
+    </nav>
+<header class="h-screen flex flex-col items-center justify-center text-center px-6">
+
+    <!-- Profile Image -->
+    <img src="profile.jpg" 
+         alt="Profile Photo"
+         class="w-40 h-40 rounded-full object-cover border-4 border-blue-500 shadow-lg mb-6">
+
+    <div>
+
+            <p class="text-blue-400 font-mono mb-4 text-lg">Hi, my name is</p>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6">MANI KANDAN S</h1>
+            <h2 class="text-3xl md:text-5xl text-slate-400 font-bold mb-8">Building data-driven applications.</h2>
+            <p class="max-w-xl mx-auto text-slate-400 leading-relaxed mb-10">
+                A BCA graduate skilled in Python and SQL, passionate about data management and operational reliability.
+            </p>
+            <a href="#project" class="border-2 border-blue-400 text-blue-400 px-8 py-3 rounded hover:bg-blue-400/10 transition font-semibold">View My Work</a>
+            <div class="flex justify-center gap-4 mt-6">
+                <a href="S_Manikandan_Resume.pdf" target="_blank" 
+                   class="border-2 border-blue-400 text-blue-400 px-6 py-2 rounded hover:bg-blue-400/10 font-semibold transition">
+                   View Resume
+                </a>
+
+                <a href="S_Manikandan_Resume.pdf" download
+                   class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 font-semibold transition">
+                   Download Resume
+                </a>
+            </div>
+
+    </div>
+</header>
+
+ <section id="about" class="py-24 max-w-5xl mx-auto px-6">
+    <div class="flex items-center mb-12">
+        <h2 class="text-3xl font-bold">About Me</h2>
+        <div class="h-[1px] bg-slate-700 flex-grow ml-6"></div>
+    </div>
+
+    <!-- About Paragraph -->
+    <p class="text-slate-400 leading-relaxed mb-12 max-w-3xl">
+        Equipped with knowledge in Python, SQL and database-driven applications. I have experience in coordinating technical tasks, managing data through academic projects and supporting user-facing requirements. I value communication and operational reliability in a professional environment.
+    </p>
+
+    <!-- Education Heading -->
+    <div class="flex items-center mb-8">
+        <h3 class="text-2xl font-bold">Education</h3>
+        <div class="h-[1px] bg-slate-700 flex-grow ml-4"></div>
+    </div>
+
+    <!-- Education Cards -->
+    <div class="space-y-4">
+
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex justify-between items-center shadow">
+            <div>
+                <h3 class="font-bold text-white">Bachelor of Computer Applications (BCA)</h3>
+                <p class="text-slate-300">Nallamuthu Gounder Mahalingam College, Pollachi</p>
+                <p class="text-slate-500 text-sm">2023 – Present</p>
+            </div>
+            <span class="bg-blue-500/80 text-white text-sm font-semibold px-4 py-2 rounded-full">58.55%</span>
+        </div>
+
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex justify-between items-center shadow">
+            <div>
+                <h3 class="font-bold text-white">Higher Secondary Certificate (HSC)</h3>
+                <p class="text-slate-300">Palani Gounder Higher Secondary School, Pollachi</p>
+                <p class="text-slate-500 text-sm">2022 – 2023</p>
+            </div>
+            <span class="bg-blue-500/80 text-white text-sm font-semibold px-4 py-2 rounded-full">81%</span>
+        </div>
+
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 flex justify-between items-center shadow">
+            <div>
+                <h3 class="font-bold text-white">Secondary School Leaving Certificate (SSLC)</h3>
+                <p class="text-slate-300">Government Higher Secondary School, Zamin Uthukuli</p>
+                <p class="text-slate-500 text-sm">2020 – 2021</p>
+            </div>
+            <span class="bg-blue-500/80 text-white text-sm font-semibold px-4 py-2 rounded-full">100%</span>
+        </div>
+
+    </div>
+</section>
+
+    <section id="skills" class="py-24 bg-slate-800/50">
+        <div class="max-w-5xl mx-auto px-6">
+            <h2 class="text-3xl font-bold mb-12 text-center">Technical Toolkit</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="skill-card bg-slate-900 p-8 rounded border border-slate-700">
+                    <i class="fab fa-python text-4xl text-blue-400 mb-4"></i>
+                    <p class="font-bold">Python</p>
+                </div>
+                <div class="skill-card bg-slate-900 p-8 rounded border border-slate-700">
+                    <i class="fas fa-database text-4xl text-blue-400 mb-4"></i>
+                    <p class="font-bold">SQL</p>
+                </div>
+                <div class="skill-card bg-slate-900 p-8 rounded border border-slate-700">
+                    <i class="fas fa-file-excel text-4xl text-blue-400 mb-4"></i>
+                    <p class="font-bold">MS Excel</p>
+                </div>
+                <div class="skill-card bg-slate-900 p-8 rounded border border-slate-700">
+                    <i class="fas fa-code text-4xl text-blue-400 mb-4"></i>
+                    <p class="font-bold">ASP.NET</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+       
+        <section id="softskills" class="py-24 max-w-5xl mx-auto px-6">
+           <div class="flex items-center mb-12">
+              <h2 class="text-3xl font-bold">Soft Skills</h2>
+              <div class="h-[1px] bg-slate-700 flex-grow ml-6"></div>
+           </div>
+    
+           <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+              <div class="bg-slate-900 p-6 rounded border border-slate-700">
+                <p class="font-bold text-blue-400">Time Management</p>
+              </div>
+              <div class="bg-slate-900 p-6 rounded border border-slate-700">
+                <p class="font-bold text-blue-400">Team Collaboration</p>
+              </div>
+              <div class="bg-slate-900 p-6 rounded border border-slate-700">
+                <p class="font-bold text-blue-400">Detail-oriented</p>
+              </div>
+              <div class="bg-slate-900 p-6 rounded border border-slate-700">
+                <p class="font-bold text-blue-400">Problem Solving</p>
+              </div>
+              <div class="bg-slate-900 p-6 rounded border border-slate-700">
+                <p class="font-bold text-blue-400">Quick learner</p>
+              </div>
+          </div>
+    </section>
+    <section id="certifications" class="py-24 max-w-5xl mx-auto px-6">
+    <div class="flex items-center mb-12">
+        <h2 class="text-3xl font-bold">Certifications</h2>
+        <div class="h-[1px] bg-slate-700 flex-grow ml-6"></div>
+    </div>
+
+    <div class="space-y-4 text-slate-300">
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 shadow">
+            <p class="font-semibold">Python for Data Science — Value Added Certificate Course</p>
+        </div>
+        <div class="bg-slate-800 p-5 rounded-xl border border-slate-700 shadow">
+            <p class="font-semibold">Fundamentals of Object Oriented Programming — NPTEL Certificate</p>
+        </div>
+    </div>
+</section>
+
+<section id="project" class="py-24 max-w-5xl mx-auto px-6">
+        <div class="flex items-center mb-12">
+            <h2 class="text-3xl font-bold">Featured Project</h2>
+            <div class="h-[1px] bg-slate-700 flex-grow ml-6"></div>
+        </div>
+        <div class="bg-slate-800 rounded-xl overflow-hidden border border-slate-700 flex flex-col md:flex-row">
+            <div class="p-8 flex-grow">
+                <h3 class="text-2xl font-bold text-blue-400 mb-2">On-Road Fuel Demand Application</h3> 
+                <p class="text-slate-400 mb-6 italic">Tech Stack: ASP.NET, SQL Server</p> 
+                <ul class="space-y-3 text-slate-300">
+                    <li><i class="fas fa-check text-blue-400 mr-2 text-sm"></i> Designed SQL Server database schema </li>
+                    <li><i class="fas fa-check text-blue-400 mr-2 text-sm"></i> Optimized queries for efficient data retrieval </li>
+                    <li><i class="fas fa-check text-blue-400 mr-2 text-sm"></i> Ensured data integrity across all modules </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+  
+
+</body>
+</html>
+<footer id="contact" class="py-24 text-center border-t border-slate-800">
+        
+    <h2 class="text-4xl font-bold mb-6">Get In Touch</h2>
+    <p class="text-slate-400 mb-8">Have a question or want to work together?</p>
+
+    <!-- Contact Display -->
+    <div class="mt-10 flex flex-col md:flex-row justify-center items-center gap-8 text-slate-400 text-lg">
+        <div class="flex items-center gap-3">
+            <i class="fas fa-user text-blue-400"></i>
+            <span>S. Manikandan</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <i class="fas fa-envelope text-blue-400"></i>
+            <span>manikandan00065@gmail.com</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <i class="fas fa-phone text-blue-400"></i>
+            <span>+91 9715035916</span>
+        </div>
+    </div>
+
+    <!-- Formspree Working Form -->
+    <div class="max-w-xl mx-auto mt-12">
+        <form action="https://formspree.io/f/mnjjogoj" method="POST" class="space-y-6">
+            <div>
+                <label class="block text-sm font-semibold mb-2 text-blue-400">Your Name</label>
+                <input type="name" name="name" required 
+                    class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-400 text-white transition" 
+                    placeholder="Enter your name">
+
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-2 text-blue-400">Your Email</label>
+                <input type="email" name="email" required 
+                    class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-400 text-white transition" 
+                    placeholder="Enter your email">
+            </div>
+            <div>
+                <label class="block text-sm font-semibold mb-2 text-blue-400">Your Message</label>
+                <textarea name="message" rows="5" required 
+                    class="w-full bg-slate-900 border border-slate-700 rounded-lg px-4 py-3 focus:outline-none focus:border-blue-400 text-white transition"
+                    placeholder="Type your message here..."></textarea>
+            </div>
+            <button type="submit" 
+                class="w-full bg-blue-500 hover:bg-blue-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 shadow-lg">
+                Send Message <i class="fas fa-paper-plane ml-2"></i>
+            </button>
+        </form>
+    </div>
+
+    <p class="text-center text-slate-500 text-sm mt-16">© 2024 Manikandan S. All rights reserved.</p>
+
+</footer>
